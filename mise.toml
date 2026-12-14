@@ -1,10 +1,10 @@
 [tools]
 python = "3.11.11"
-jactionlint = "2.7.0"
-gh = "2.106.0"
-shellcheck = "0.11.0"
-prek = "0.5.12"
-ruff = "0.17.6"
+jactionlint = "2.7.2"
+gh = "2.107.0"
+shellcheck = "0.12.0"
+prek = "0.6.1"
+ruff = "0.17.7"
 uv = "0.13.10"
 
 [env]
